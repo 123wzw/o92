@@ -1,0 +1,29 @@
+[package]
+name = "file-metadata-indexer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+actix-web = "4.4"
+tantivy = "0.22"
+rusqlite = { version = "0.31", features = ["chrono"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.35", features = ["full"] }
+notify = "6.1"
+chrono = { version = "0.4", features = ["serde"] }
+walkdir = "2.4"
+thiserror = "1.0"
+anyhow = "1.0"
+log = "0.4"
+env_logger = "0.11"
+ndarray = "0.15"
+rand = "0.8"
+lru = "0.12"
+dirs = "5.0"
+bytemuck = "1.14"
+whoami = "1.5"
+
+[[bin]]
+name = "file-metadata-indexer"
+path = "src/main.rs"
